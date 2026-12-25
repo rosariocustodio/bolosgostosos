@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CQB Hamburgueria Aveiro</title>
+<meta name="description" content="Hambúrgueres artesanais em Aveiro. Smash, clássicos e especiais da casa, todos os dias a partir das 12h. Encomende online ou reserve mesa: 936 365 419.">
+<!-- Proposta: retirar a linha seguinte quando o restaurante aprovar e o site for publicado -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6c321">
+<meta property="og:title" content="CQB Hamburgueria Aveiro">
+<meta property="og:image" content="images/smash-triplo.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "CQB Hamburgueria", "servesCuisine": "Hambúrgueres artesanais", "telephone": "+351936365419", "priceRange": "€€", "address": {"@type": "PostalAddress", "streetAddress": "Rua Dr. João de Moura 29", "postalCode": "3800-750", "addressLocality": "Aveiro", "addressCountry": "PT"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "12:00", "closes": "23:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "12:00", "closes": "00:00"}], "sameAs": ["https://www.instagram.com/cqbhamburgueria.aveiro/"]}</script>
+</head>
+<body>
+<header class="top">
+<a class="logo" href="#inicio">CQB <span>Hamburgueria</span></a>
+<nav aria-label="Principal"><a href="#menu">Menu</a><a href="#reservas">Reservas</a><a href="#visitar">Onde estamos</a></nav>
+<a class="btn" href="https://www.foodbooking.com/ordering/restaurant/menu?company_uid=830452e6-dded-4ee5-9f2e-4edd2cbd6ea3&amp;restaurant_uid=7703da5c-3647-4679-8462-1950410c5137">Encomendar</a>
+</header>
+<main>
+<section class="hero" id="inicio">
+<div class="say">
+<h1>Hambúrgueres artesanais em Aveiro</h1>
+<p>Carne tostada na chapa, cheddar a derreter e maionese da casa. Só falta escolher o tamanho da fome.</p>
+<fieldset><legend>Quantas carnes no seu smash?</legend>
+<div class="pick">
+<label><input type="radio" name="s" value="0" id="s1">Uma</label>
+<label><input type="radio" name="s" value="1" id="s2">Duas</label>
+<label><input type="radio" name="s" value="2" id="s3" checked>Três</label>
+</div></fieldset>
+<p class="sum" aria-live="polite"><strong id="nome">Smash Triplo</strong><b id="preco">12,00 €</b></p>
+<div class="acts"><a class="btn big" href="https://www.foodbooking.com/ordering/restaurant/menu?company_uid=830452e6-dded-4ee5-9f2e-4edd2cbd6ea3&amp;restaurant_uid=7703da5c-3647-4679-8462-1950410c5137">Encomendar agora</a><a class="lnk" href="#menu">Ver o menu</a></div>
+</div>
+<div class="shot">
+<img src="images/smash.jpg" alt="Smash com uma carne" width="670" height="450">
+<img src="images/smash-duplo.jpg" alt="Smash Duplo" width="670" height="450">
+<img class="on" src="images/smash-triplo.jpg" alt="Smash Triplo com cheddar derretido e cebola roxa" width="670" height="450">
+</div>
+</section>
+<section class="stars" aria-label="Especiais da casa">
+<article><img src="images/rainha.jpg" width="670" height="450" alt="Rainha, com duas carnes, bacon e creme de cheddar"><div><h2>Rainha, a queridinha da casa</h2><p>Pão com crosta de manteiga, duas carnes de 160 g, bacon, cebola caramelizada e creme de cheddar.</p><b>16,00 €</b></div></article>
+<article><img src="images/big.jpg" width="654" height="442" alt="BIG, com cheddar a escorrer"><div><h2>BIG, o nosso monstro</h2><p>Duas carnes de 180 g, cheddar a dobrar e onion rings a segurar a estrutura. Venha com fome.</p><b>17,00 €</b></div></article>
+</section>
+<section class="menu" id="menu">
+<div class="mh"><h2>O menu</h2><nav aria-label="Secções do menu"><a href="#burgers">Hambúrgueres</a><a href="#entradas">Entradas</a><a href="#dogs">Dogs e sobremesas</a><a href="#bebidas">Bebidas</a></nav></div>
+<h3 id="burgers">Hambúrgueres</h3><ul class="grid"><li><img src="images/smash.jpg" width="670" height="450" loading="lazy" alt="Smash"><h4>Smash</h4><b>10,00 €</b><p>Pão brioche, carne tostada de 80 g, cheddar fundido, cebola roxa, picles, ketchup, mostarda e maionese da casa.</p></li>
+<li><img src="images/smash-duplo.jpg" width="670" height="450" loading="lazy" alt="Smash Duplo"><h4>Smash Duplo</h4><b>11,00 €</b><p>Duas carnes tostadas de 80 g em pão brioche, com cheddar fundido, cebola roxa, picles e maionese da casa.</p></li>
+<li><img src="images/smash-triplo.jpg" width="654" height="442" loading="lazy" alt="Smash Triplo"><h4>Smash Triplo</h4><b>12,00 €</b><p>Três carnes tostadas de 80 g em pão brioche, com cheddar fundido, cebola roxa, picles e maionese da casa.</p></li>
+<li><img src="images/cqb.jpg" width="335" height="225" loading="lazy" alt="CQB"><h4>CQB</h4><b>11,00 €</b><p>Carne suculenta de 180 g, cheddar, cebola caramelizada, fatias de bacon, picles e maionese da casa.</p></li>
+<li><img src="images/pcq.jpg" width="654" height="442" loading="lazy" alt="PCQ"><h4>PCQ</h4><b>9,00 €</b><p>Pão macio, carne temperada de 160 g, queijo gouda e uma maionese verde que lembra o Brasil.</p></li>
+<li><img src="images/salad.jpg" width="670" height="450" loading="lazy" alt="Salad"><h4>Salad</h4><b>10,00 €</b><p>Carne de 160 g, queijo gouda, alface, tomate, cebola roxa, picles e maionese da casa.</p></li>
+<li><img src="images/frango.jpg" width="670" height="450" loading="lazy" alt="Frango Panado"><h4>Frango Panado</h4><b>11,00 €</b><p>Frango panado crocante, queijo gouda, rúcula fresca, tomate cherry e salada coleslaw.</p></li>
+<li><img src="images/brie.jpg" width="670" height="450" loading="lazy" alt="Brie"><h4>Brie</h4><b>14,00 €</b><p>Carne de 160 g, queijo brie, cebola crispy, fatias de bacon, tomate cherry e picles.</p></li>
+<li><img src="images/catucrispe.jpg" width="670" height="450" loading="lazy" alt="Catucrispe"><h4>Catucrispe</h4><b>15,00 €</b><p>Carne temperada de 180 g, requeijão tipo Catupiry, couve crispy, cubos de bacon e maionese da casa.</p></li>
+<li><img src="images/cheese.jpg" width="670" height="450" loading="lazy" alt="Cheese"><h4>Cheese</h4><b>16,00 €</b><p>Carne de 180 g, mozzarella panada, rúcula fresca, tomate, azeite, orégãos e maionese da casa.</p></li>
+<li><img src="images/rainha.jpg" width="670" height="450" loading="lazy" alt="Rainha"><h4>Rainha</h4><b>16,00 €</b><p>Duas carnes de 160 g, cheddar, cebola caramelizada, bacon, creme de cheddar e cebola crispy.</p></li>
+<li><img src="images/big.jpg" width="654" height="442" loading="lazy" alt="BIG"><h4>BIG</h4><b>17,00 €</b><p>Duas carnes de 180 g, cheddar a dobrar, onion rings, cebola caramelizada, bacon e creme de cheddar.</p></li>
+</ul>
+<h3 id="entradas">Entradas para partilhar</h3><ul class="grid"><li><img src="images/batata-cheddar.jpg" width="654" height="442" loading="lazy" alt="Batata com cheddar e bacon"><h4>Batata com cheddar e bacon</h4><b>6,00 €</b><p>380 g de batata com creme de cheddar e cubos de bacon crocante.</p></li>
+<li><img src="images/palitos.jpg" width="335" height="225" loading="lazy" alt="Palitos de queijo"><h4>Palitos de queijo</h4><b>5,00 €</b><p>Quatro palitos panados, com queijo que estica.</p></li>
+<li><img src="images/onion-rings.jpg" width="670" height="450" loading="lazy" alt="Onion rings"><h4>Onion rings</h4><b>4,50 €</b><p>Dez aros de cebola, sequinhos e crocantes.</p></li>
+<li><img src="images/batata.jpg" width="335" height="225" loading="lazy" alt="Batata frita"><h4>Batata frita</h4><b>4,00 €</b><p>200 g de batata frita crocante.</p></li>
+</ul>
+<h3 id="dogs">Dogs e sobremesas</h3><ul class="grid"><li><img src="images/cqb-dog.jpg" width="670" height="450" loading="lazy" alt="CQB Dog"><h4>CQB Dog</h4><b>8,50 €</b><p>Salsicha, bacon picado, queijo gouda, cebola crispy, ketchup e mostarda.</p></li>
+<li><img src="images/americano.jpg" width="670" height="450" loading="lazy" alt="Americano"><h4>Americano</h4><b>7,00 €</b><p>Salsicha, batata palha, molho especial, ketchup e mostarda.</p></li>
+<li><img src="images/pudim.jpg" width="670" height="450" loading="lazy" alt="Pudim"><h4>Pudim</h4><b>4,00 €</b><p>Pudim com caramelo. Sujeito à disponibilidade do dia.</p></li>
+<li><img src="images/mousse.jpg" width="670" height="450" loading="lazy" alt="Mousse"><h4>Mousse</h4><b>4,00 €</b><p>De chocolate ou maracujá.</p></li>
+</ul>
+<div class="lists"><div><h3>Também temos</h3><ul><li><span>CQB Dog Cheddar<small>com bacon e cebola crispy</small></span><b>9,00 €</b></li><li><span>Piscina de cheddar<small>300 g, para mergulhar tudo</small></span><b>6,50 €</b></li><li><span>Nuggets<small>8 unidades</small></span><b>4,50 €</b></li></ul></div>
+<div id="bebidas"><h3>Bebidas</h3><ul><li><span>Sumo natural<small>400 ml</small></span><b>3,50 €</b></li><li><span>Cola, Cola Zero ou 7 Up<small>33 cl</small></span><b>2,50 €</b></li><li><span>Pedras Limão</span><b>2,50 €</b></li><li><span>Compal<small>20 cl</small></span><b>2,00 €</b></li><li><span>Água<small>33 cl, com ou sem gás</small></span><b>1,50 €</b></li></ul></div></div>
+</section>
+<section class="book" id="reservas">
+<div><h2>Mesa para quantos?</h2><p>Ligue e guardamos o seu lugar. Também pode reservar online, no mesmo sítio onde faz as encomendas.</p>
+<a class="tel" href="tel:+351936365419">936 365 419</a>
+<a class="lnk" href="https://www.foodbooking.com/ordering/restaurant/menu?company_uid=830452e6-dded-4ee5-9f2e-4edd2cbd6ea3&amp;restaurant_uid=7703da5c-3647-4679-8462-1950410c5137">Reservar online</a></div>
+</section>
+<section class="visit" id="visitar">
+<div><h2>Onde estamos</h2><p class="lg">Rua Dr. João de Moura 29<br>3800-750 Aveiro</p><a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=CQB+Hamburgueria+Rua+Dr.+Jo%C3%A3o+de+Moura+29+3800-750+Aveiro">Abrir no mapa</a></div>
+<div><h2>Horário</h2><p class="now" id="estado" hidden></p><dl><dt>Domingo a quinta</dt><dd>12h00 às 23h00</dd><dt>Sexta e sábado</dt><dd>12h00 às 00h00</dd></dl></div>
+<div><h2>Como pedir</h2><p>Entrega em casa, levantamento ou à mesa. A taxa de entrega depende da zona.</p><p>Aceitamos dinheiro e cartão.</p><a class="lnk" href="https://www.instagram.com/cqbhamburgueria.aveiro/">Instagram da CQB</a></div>
+</section>
+</main>
+<footer><a class="logo" href="#inicio">CQB <span>Hamburgueria</span></a><p>Proposta de site. Ainda não é a página oficial do restaurante.</p></footer>
+<div class="bar"><a href="tel:+351936365419">Ligar</a><a class="btn" href="https://www.foodbooking.com/ordering/restaurant/menu?company_uid=830452e6-dded-4ee5-9f2e-4edd2cbd6ea3&amp;restaurant_uid=7703da5c-3647-4679-8462-1950410c5137">Encomendar</a></div>
+<script src="script.js"></script>
+</body>
+</html>
